@@ -13,4 +13,4 @@ int main (){
   	printf ("Xuat so nguyen a: %d", a);
     	printf ("xuat so nguyen b: %d", b);
 
-    
+    //lan da o day
